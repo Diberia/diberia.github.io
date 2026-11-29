@@ -33,12 +33,20 @@ To be identificational (after verbs) (indirect) [To Be: Iran + Naro + Narna]
 - Tyræ + Gjärän (Lyræ + Wyrän)
 
 To be stational (like I am good) (indirect) [To be st: Eðjur + Iraður + Iradär]
-- Naður + Neðuän (Naðr + Neðun)
-- Hagur + Heguän (Hagr + Hegun)
-- Daður + Daðuän (Daðr + Daðun)
-- ćauðe + ćeðuän (ćauð + ćeðun)
-- Sauðeð + Saunðegen (Sauð + Saunðug)
-- Tyaðe + Tyuðen (Tyað + Tyuðim)
+- Nað-ur- + Neðu-än- (Nað-r- + Neð-un-)
+- Ha-gur- + He-guän- (Ha-gr- + He-gun-)
+- Da-ður- + Da-ðuän- (Da-ðr- + Da-ðun-)
+- ćau-ðe- + ćeðuän- (ć-auð- + ć-eðun-)
+- Sau-ðeð- + Saunð-egen- (Sauð- + Sa-unðug-)
+- Ty-aðe- + Ty-uðen- (T-yað- + T-yuðim-)
+
+Indirects (me, you etc) (When someone does smthng to an object) [Tbcm: Egjan + Nagja + Ugja]
+- Gire (Gire-gan- + Gir-engen- (Gire-wyn- + Gir-eve-))
+- Sure (Sur-esa- + Sur-eðen- (Sure-sje- + Sur-ebi-))
+- Farð - Härð (Far-ðat- - Här-ðat- + Far-sen- - Har-sän- (Fa-rad- + F-arðan-))
+- Gor (Go-rrad- + Go-ran- (Go-raha- + Go-ranu-))
+- Svec (Svec-þé- + Svec-tén- (S-veþe- + S-viða-))
+- Haiðe (Ha-iðæ- + Ha-iðän- (L-ysaa- + W-vän-))
 
 Transistive auxiliary appendix (NOR-NORK)
 [IT COMES BEHIND CLASS I VERBS TOO WHEN TRANSISTIVE!!!]
@@ -56,17 +64,9 @@ Transistive auxiliary appendix (Dative NOR-NORI + NOR-NORI-NORK)
 - -reid, -reisu, -reiyu, -reigu, -reiswe, reiye
 - //, -hädzeisu, hädzeiyu, //, -hädzeiswe, -hädzeiće
 - -raðseisjot, //, -raðseisjyo, -raðseisju, //, -raðseiće
-- -reiþit, reiþisu, reiþjo, reiþigu, reiþiswe, reiþje
+- -reiþit, -reiþisu, -reiþjo, -reiþigu, -reiþiswe, -reiþje
 
 Watch out, softening can happen!!!
-
-Indirects (me, you etc) (When someone does smthng to an object) [Tbcm: Egjan + Nagja + Ugja]
-- Gire (Giregan + Girengen (Girewyn + Gireve))
-- Sure (Suresa + Sureðen (Suresje + Surebi))
-- Farð - Härð (Farðat - Härðat + Farsen - Harsän (Farad + Farðan))
-- Gor (Gorrad + Goran (Goraha + Goranu))
-- Svec (Svecþé + Svectén (Sveþe + Sviða))
-- Haiðe (Haiðæ + Haiðän (Lysaa + Wvän))
 
 Brain help:
 Adun giregan-reitut
