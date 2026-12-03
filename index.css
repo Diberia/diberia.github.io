@@ -25,6 +25,14 @@ details.up {
     top: 75px;
 }
 
+.versioncontrol {
+    display: block;
+    background: #dededeaa;
+    border-radius: 6px;
+
+    font-style: italic;
+}
+
 .copyrightstuff {
     display: block;
     align-items: center;
