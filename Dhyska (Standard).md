@@ -69,6 +69,10 @@ Transistive auxiliary appendix (Dative NOR-NORI + NOR-NORI-NORK)
 Watch out, softening can happen!!!
 
 Brain help:
+Subject only, transistive (no further info needed), transistive (more info needed)
+
+Naður, ðut, änðut / ganðut
+
 Adun giregan-reitut
 
 ñgéik suć adun giregan-reitut
@@ -387,10 +391,10 @@ Stranger (hard)
 Näjovo
 
 Local King / Count (hard)
-Erege
+Hirultva
 
 Local Queen (hard)
-Eregina
+Hirultvyy
 
 From
 -tić
@@ -431,10 +435,7 @@ Hope (soft)
 Iþgaropfea
 
 Honor (hard)
-Oćoré
-
-Cold
-Ćoc
+Usjdiardu
 
 To reach (to be after)
 Lehagja
@@ -467,7 +468,7 @@ Sister (soft)
 Äreba
 
 Time (soft)
-Tiimy
+Kilur
 
 Dirt (hard)
 Sikinherja
@@ -493,11 +494,11 @@ Il²om
 Hibernation
 Dvale
 
-Dream (hard)
-Draumy
+To dream (to be after)
+æmäh
 
-Find (to be after)
-Findair / Fundor
+Find (to be after, changes obj.)
+Aurhjiðen / Aurhjiðis
 
 Again
 Bjejro
@@ -527,7 +528,7 @@ Control
 Erageno
 
 Cross (nome)
-Gurucea
+Jædæ
 
 Name
 Hyl²sena
@@ -709,7 +710,7 @@ Before / In front of (after all nouns)
 Avreyn
 
 Spear (soft)
-Spjot
+Fjot
 
 Holy
 Dænt
@@ -861,7 +862,7 @@ To drain / to empty (to be after, changes obj.)
 Häćegæ
 
 Ocean / Sea (hard)
-Iksazo
+I(t)saiswz
 
 Main course / Main meal (soft)
 Flaþućsjana
@@ -997,7 +998,7 @@ Way (soft)
 Moður
 
 Place (hard)
-L²ehu
+Himul²tað
 
 Bad
 Thr²a
@@ -1024,12 +1025,12 @@ Already
 Dagwenek
 
 Should (Class I)
-- Bjerha
-- Bjećara
-- Bjerhbeha
-- Bjeginhar
-- Bjeðanćar
-- Bjelohar
+- Ferha
+- Fećara
+- Ferhbeha
+- Feginhar
+- Feðanćar
+- Felohar
 
 Misery (hard)
 Tehbja
@@ -1084,3 +1085,33 @@ Hufä
 
 To dress (to be after, changes obj.)
 Janðe + Jeinti
+
+Mountain (hard)
+Mangy
+
+Still ("immer noch" in german)
+Urayðy
+
+So...
+Fjer
+
+High
+Koja
+
+Wound (soft)
+Rauð
+
+To heal (to be after, dative, changes obj.)
+Sjæður
+
+Near to something
+Gærð
+
+To breathe (to be after)
+Ornaþ
+
+Blood (hard)
+Udol
+
+To shiver (to be after)
+ðarðara
