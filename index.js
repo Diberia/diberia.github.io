@@ -1,1 +1,1 @@
-window.alert("This project is unfinished and may change in the future. This site is finished once this message stops appearing")
+window.alert("IN DEVELOPMENT NOTICE: This project is unfinished and will change in the future.")

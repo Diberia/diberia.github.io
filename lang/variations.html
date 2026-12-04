@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <title>Variations</title>
+
+        <link rel="stylesheet" href="languages.css"/>
+        <link rel="icon" href="icon.png"/>
+    </head>
+    <body>
+        <header class="topbar">
+            <div class="logo">
+                Language Guide: Variations
+            </div>
+
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="languages.html">Back</a>
+            </nav>
+        </header>
+        <div class="layout">
+            <details open class="sidebar">
+                <summary>Contents</summary>
+
+                <ul>
+                    <li>Placeholder</li>
+                </ul>
+            </details>
+            <main class="content">
+                <p class="versioncontrol">
+                    READ ME: You are currently viewing this site in the standard linguistic version. If you do not understand the content
+                    consider switching to the easy version found <a href="variations_EV.html">HERE</a>
+                </p>
+                <article>
+                    <h1>Variations</h1>
+                </article>
+                <footer class="copyrightstuff">
+                    Copyright (c) 2026 BeyondRealityOfficial.<br>
+                    Official repository: <a href="https://github.com/Diberia/diberia.github.io/">https://github.com/Diberia/diberia.github.io/</a>
+                </footer>
+            </main>
+        </div>
+
+        <script src="languages.js"></script>
+        <script>
+            const topbar = document.querySelector('.topbar');
+            const side = document.querySelector('.sidebar');
+            let lastScrollY = window.scrollY;
+
+            window.addEventListener('scroll', () => {
+                const currentScrollY = window.scrollY;
+
+                if (currentScrollY > lastScrollY && currentScrollY > 80) {
+                    topbar.classList.add('hidden');
+                    side.classList.remove('up');
+                } else {
+                    topbar.classList.remove('hidden');
+                    side.classList.add('up');
+                }
+
+                lastScrollY = currentScrollY;
+            }, { passive: true });
+        </script>
+        <style>
+            .tablething {
+                border-collapse: collapse;
+                width: 100%;
+                margin: 15px 0;
+            }
+
+            .tablething th,
+            .tablething td {
+                border: 1px solid #888;
+                padding: 8px 12px;
+                text-align: center;
+            }
+
+            .tablething th {
+                background-color: #eee;
+            }
+
+            .tablething tr:nth-child(even) {
+                background-color: #f5f5f5;
+            }
+        </style>
+    </body>
+</html>

@@ -511,10 +511,10 @@
         <script>
             const topbar = document.querySelector('.topbar');
             const side = document.querySelector('.sidebar');
-            let lastScrollY = window.screenY;
+            let lastScrollY = window.scrollY;
 
             window.addEventListener('scroll', () => {
-                const currentScrollY = window.screenY;
+                const currentScrollY = window.scrollY;
 
                 if (currentScrollY > lastScrollY && currentScrollY > 80) {
                     topbar.classList.add('hidden');
