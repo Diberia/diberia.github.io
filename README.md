@@ -24,4 +24,7 @@ Licensed under the Creative Commons
 Attribution-NonCommercial-ShareAlike 4.0
 International License.
 
+THIS WORK IS NOT OF CREATIVE ORIGIN BUT OF SCIENTIFIC, THIS LICENSE SHALL ONLY PROTECT
+THE SPREAD OF MISINFORMATION
+
 https://creativecommons.org/licenses/by-nc-sa/4.0/
