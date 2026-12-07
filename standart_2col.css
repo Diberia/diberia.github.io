@@ -203,11 +203,10 @@ h3 {
 
     details {
         position: static;
-        display: none;
     }
 
-    .content details {
-        display: table;
+    .sidebar {
+        display: none;
     }
 
     .retractable *:not(h2) {
