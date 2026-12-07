@@ -137,6 +137,7 @@ h3 {
     border-collapse: collapse;
     width: 100%;
     margin: 15px 0;
+    min-width: 400px;
 }
 
 .tablething th,
@@ -230,7 +231,17 @@ h3 {
     .retractable.extended table {
         display: table;
         border-collapse: collapse;
-        width: 100%;
+        width: max-content;
+        min-width: 100%;
+    }
+
+    .retractable.extended tr {
+        display: table-row;
+    }
+
+    .retractable.extended th, 
+    .retractable.extended td {
+        display: table-cell;
     }
 
     .retractable.extended h2::after {
