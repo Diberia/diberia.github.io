@@ -6,7 +6,7 @@
 
         <title>Diberian Mythology</title>
 
-        <link rel="stylesheet" href="mythology.css"/>
+        <link rel="stylesheet" href="standart_2col.css"/>
         <link rel="icon" href="icon2.png"/>
     </head>
     <body>
@@ -47,7 +47,7 @@
                         languages and <a href="https://en.wikipedia.org/wiki/Indo-European_migrations" target="_blank">cultures</a> spread, therefore Germanic and Norse mythology are a perfect fit.
                     </p>
 
-                    <section id="script">
+                    <section id="script" class="retractable">
                         <h2>The Scripture</h2>
 
                         <p>
@@ -265,7 +265,7 @@
                         </p>
                     </section>
 
-                    <section id="gods">
+                    <section id="gods" class="retractable">
                         <h2>Deities</h2>
 
                         <p>
@@ -464,37 +464,37 @@
                         </p>
                     </section>
 
-                    <section id="ending">
+                    <section id="ending" class="retractable">
                         <h2>Kala - The end of all</h2>
 
                         <p></p>
                     </section>
 
-                    <section id="sword">
+                    <section id="sword" class="retractable">
                         <h2>Ccadfarćć - The sword of "Imar"</h2>
 
                         <p></p>
                     </section>
 
-                    <section id="fate">
+                    <section id="fate" class="retractable">
                         <h2>Diberian view of "fate"</h2>
 
                         <p></p>
                     </section>
                     
-                    <section id="totems">
+                    <section id="totems" class="retractable">
                         <h2>Totems</h2>
 
                         <p></p>
                     </section>
 
-                    <section id="crystalm">
+                    <section id="crystalm" class="retractable">
                         <h2>The Crystal</h2>
 
                         <p></p>
                     </section>
 
-                    <section id="bloodlin">
+                    <section id="bloodlin" class="retractable">
                         <h2>The Bloodlines</h2>
 
                         <p></p>
@@ -507,28 +507,11 @@
             </main>
         </div>
 
-        <script src="mythology.js"></script>
-        <script>
-            const topbar = document.querySelector('.topbar');
-            const side = document.querySelector('.sidebar');
-            let lastScrollY = window.scrollY;
-
-            window.addEventListener('scroll', () => {
-                const currentScrollY = window.scrollY;
-
-                if (currentScrollY > lastScrollY && currentScrollY > 80) {
-                    topbar.classList.add('hidden');
-                    side.classList.remove('up');
-                } else {
-                    topbar.classList.remove('hidden');
-                    side.classList.add('up');
-                }
-
-                lastScrollY = currentScrollY;
-            }, { passive: true });
-        </script>
-        <!--<style>
-            perhaps for tablething
-        </style>-->
+        <script src="standart.js"></script>
+        <style>
+            .latinStuff {
+               font-family: 'Trajan Pro', serif;
+            }
+        </style>
     </body>
 </html>

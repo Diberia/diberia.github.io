@@ -6,7 +6,7 @@
 
         <title>Writing System</title>
 
-        <link rel="stylesheet" href="languages.css"/>
+        <link rel="stylesheet" href="../standart_2col.css"/>
         <link rel="icon" href="icon.png"/>
     </head>
     <body>
@@ -35,6 +35,8 @@
                 </p>
                 <article>
                     <h1>Writing System</h1>
+
+                    <section id=""></section>
                 </article>
                 <footer class="copyrightstuff">
                     Copyright (c) 2026 BeyondRealityOfficial.<br>
@@ -43,47 +45,6 @@
             </main>
         </div>
 
-        <script src="languages.js"></script>
-        <script>
-            const topbar = document.querySelector('.topbar');
-            const side = document.querySelector('.sidebar');
-            let lastScrollY = window.scrollY;
-
-            window.addEventListener('scroll', () => {
-                const currentScrollY = window.scrollY;
-
-                if (currentScrollY > lastScrollY && currentScrollY > 80) {
-                    topbar.classList.add('hidden');
-                    side.classList.remove('up');
-                } else {
-                    topbar.classList.remove('hidden');
-                    side.classList.add('up');
-                }
-
-                lastScrollY = currentScrollY;
-            }, { passive: true });
-        </script>
-        <style>
-            .tablething {
-                border-collapse: collapse;
-                width: 100%;
-                margin: 15px 0;
-            }
-
-            .tablething th,
-            .tablething td {
-                border: 1px solid #888;
-                padding: 8px 12px;
-                text-align: center;
-            }
-
-            .tablething th {
-                background-color: #eee;
-            }
-
-            .tablething tr:nth-child(even) {
-                background-color: #f5f5f5;
-            }
-        </style>
+        <script src="../standart.js"></script>
     </body>
 </html>

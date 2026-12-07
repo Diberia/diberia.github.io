@@ -6,7 +6,7 @@
 
         <title>Diberian Culture Encyclopedia</title>
 
-        <link rel="stylesheet" href="index.css"/>
+        <link rel="stylesheet" href="standart_3col.css"/>
         <link rel="icon" href="icon.png"/>
     </head>
     <body>
@@ -399,43 +399,6 @@
         </div>
 
         <script src="index.js"></script>
-        <script>
-            const topbar = document.querySelector('.topbar');
-            const side = document.querySelector('.sidebar');
-            let lastScrollY = window.scrollY;
-
-            window.addEventListener('scroll', () => {
-                const currentScrollY = window.scrollY;
-
-                if (currentScrollY > lastScrollY && currentScrollY > 80) {
-                    topbar.classList.add('hidden');
-                    side.classList.remove('up');
-                } else {
-                    topbar.classList.remove('hidden');
-                    side.classList.add('up');
-                }
-
-                lastScrollY = currentScrollY;
-            }, { passive: true });
-        </script>
-        <script>
-            const mobile = window.matchMedia("(min-width: 900px)");
-
-            if (!mobile.matches) {
-                document.querySelectorAll(".retractable").forEach(section => {
-                    const heading = section.querySelector("h2");
-
-                    heading.addEventListener("click", () => {
-                        if (section.classList.contains("extended")) {
-                            section.classList.remove("extended");
-                        } else {
-                            section.classList.add("extended");
-                        }
-                    })
-                });
-            } else {
-                console.log("Desktop mode");
-            }
-        </script>
+        <script src="standart.js"></script>
     </body>
 </html>

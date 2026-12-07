@@ -133,6 +133,32 @@ h3 {
     color: #54595d;
 }
 
+.tablething {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.tablething th,
+.tablething td {
+    border: 1px solid #888;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+.tablething th {
+    background-color: #eee;
+}
+
+.tablething tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+.table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
 @media (max-width: 900px) {
     .topbar {
         width: 100%;
@@ -176,5 +202,38 @@ h3 {
 
     details {
         position: static;
+        display: none;
+    }
+
+    .retractable *:not(h2) {
+        display: none;
+    }
+
+    .retractable h2 {
+        border: 1px solid #a2a9b1;
+        cursor: pointer;
+    }
+
+    .retractable h2::after {
+        content: " ▷";
+    }
+
+    .retractable.extended *:not(h2) {
+        display: block;
+    }
+
+    .retractable.extended .table-wrap {
+        max-width: 100%;
+        overflow-x: auto;   
+    }
+
+    .retractable.extended table {
+        display: table;
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    .retractable.extended h2::after {
+        content: " ▼";
     }
 }

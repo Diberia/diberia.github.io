@@ -6,7 +6,7 @@
 
         <title>Proto-Vasconic</title>
 
-        <link rel="stylesheet" href="vasconic.css"/>
+        <link rel="stylesheet" href="../standart_2col.css"/>
         <link rel="icon" href="icon.png"/>
     </head>
     <body>
@@ -16,11 +16,12 @@
             </div>
 
             <nav>
-                <a href="index.html">Home</a>
+                <a href="../index.html">Home</a>
                 <a href="languages.html">Languages</a>
             </nav>
         </header>
         <div class="layout">
+            <details></details>
             <main class="content">
                 <article>
                     <h1>Proto-Vasconic</h1>
@@ -36,22 +37,6 @@
             </main>
         </div>
 
-        <script src="vasconic.js"></script>
-        <script>
-            const topbar = document.querySelector('.topbar');
-            let lastScrollY = window.scrollY;
-
-            window.addEventListener('scroll', () => {
-                const currentScrollY = window.scrollY;
-
-                if (currentScrollY > lastScrollY && currentScrollY > 80) {
-                    topbar.classList.add('hidden');
-                } else {
-                    topbar.classList.remove('hidden');
-                }
-
-                lastScrollY = currentScrollY;
-            }, { passive: true });
-        </script>
+        <script src="../standart.js"></script>
     </body>
 </html>
