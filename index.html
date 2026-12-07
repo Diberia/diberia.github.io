@@ -94,7 +94,7 @@
                         </p>
                     </section>
 
-                    <section id="idea">
+                    <section id="idea" class="retractable">
                         <h2>The Idea and Reconstruction methods</h2>
 
                         <h3>Using Indo-European branching for hypothesises</h3>
@@ -130,7 +130,7 @@
                         </p>
                     </section>
 
-                    <section id="history">
+                    <section id="history" class="retractable">
                         <h2>History (Of Europe and Diberians)</h2>
 
                         <h3>~43.000 BCE - ~40.000 BCE</h3>
@@ -277,7 +277,7 @@
                         </p>
                     </section>
 
-                    <section id="cultural">
+                    <section id="cultural" class="retractable">
                         <h2>Culture</h2> <!--Explaining non-IE things-->
 
                         <p>
@@ -285,7 +285,7 @@
                         </p>
                     </section>
 
-                    <section id="people">
+                    <section id="people" class="retractable">
                         <h2>People</h2>
 
                         <p>
@@ -293,7 +293,7 @@
                         </p>
                     </section>
 
-                    <section id="food">
+                    <section id="food" class="retractable">
                         <h2>Food</h2>
 
                         <p>
@@ -302,7 +302,7 @@
                         </p>
                     </section>
 
-                    <section id="music">
+                    <section id="music" class="retractable">
                         <h2>Musical Traditions</h2>
 
                         <p>
@@ -311,7 +311,7 @@
                         </p>
                     </section>
 
-                    <section id="disclaimer">
+                    <section id="disclaimer" class="retractable">
                         <h2>Disclaimer</h2>
 
                         <p>
@@ -417,6 +417,25 @@
 
                 lastScrollY = currentScrollY;
             }, { passive: true });
+        </script>
+        <script>
+            const mobile = window.matchMedia("(min-width: 900px)");
+
+            if (!mobile.matches) {
+                document.querySelectorAll(".retractable").forEach(section => {
+                    const heading = section.querySelector("h2");
+
+                    heading.addEventListener("click", () => {
+                        if (section.classList.contains("extended")) {
+                            section.classList.remove("extended");
+                        } else {
+                            section.classList.add("extended");
+                        }
+                    })
+                });
+            } else {
+                console.log("Desktop mode");
+            }
         </script>
     </body>
 </html>

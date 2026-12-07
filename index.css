@@ -252,5 +252,27 @@ h3 {
 
     details {
         position: static;
+        display: none;
+    }
+
+    .retractable *:not(h2) {
+        display: none;
+    }
+
+    .retractable h2 {
+        border: 1px solid #a2a9b1;
+        cursor: pointer;
+    }
+
+    .retractable h2::after {
+        content: " ▷";
+    }
+
+    .retractable.extended *:not(h2) {
+        display: block;
+    }
+
+    .retractable.extended h2::after {
+        content: " ▼";
     }
 }
