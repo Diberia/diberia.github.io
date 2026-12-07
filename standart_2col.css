@@ -206,6 +206,10 @@ h3 {
         display: none;
     }
 
+    .content details {
+        display: table;
+    }
+
     .retractable *:not(h2) {
         display: none;
     }
