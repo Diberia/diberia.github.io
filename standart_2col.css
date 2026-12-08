@@ -223,7 +223,7 @@ h3 {
     }
 
     .retractable.extended *:not(h2) {
-        display: block;
+        display: revert;
     }
 
     .retractable.extended .table-wrap {
