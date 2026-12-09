@@ -127,7 +127,7 @@ This / This (soft)
 Hrawu / Hćrev
 
 That / that (conjunction) / That (soft)
-Hrowi / Druð / Hćret
+Hrowi / -druð / Hćret
 
 With
 -reihin
@@ -730,7 +730,7 @@ Urtuðh + Urtano + Urtanaz
 Earlier / sooner
 Éhnago
 
-Last
+Last (as in "The last table")
 Hanew
 
 True
@@ -779,7 +779,7 @@ To sharpen (to be after, changes obj.)
 Dornodit
 
 To give (to be after)
-Gebo
+Gebo / Giv
 
 Life (soft)
 Bezit
@@ -1115,3 +1115,15 @@ Udol
 
 To shiver (to be after)
 ðarðara
+
+Snow (hard)
+Ilurur
+
+Winter (hard)
+Nigvr²
+
+Next
+Hrengu
+
+Cave man (hard)
+Diuda
