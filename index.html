@@ -42,7 +42,26 @@
             </details>
             <main class="content">
                 <article>
-                    <h1>Diberian Culture</h1>
+                    <div class="header-cont">
+                        <h1>Diberian Culture</h1>
+
+                        <div class="local-cont">
+                            <details class="local">
+                                <summary>文A - Languages</summary>
+
+                                <ul class="local-menu">
+                                    <li><a href="index.html">English</a></li>
+                                    <li><a href="_localization/de/index_de.html">Deutsch</a></li>
+                                    <li><a href="_localization/es/index_es.html">Español</a></li>
+                                    <li><a href="_localization/fr/index_fr.html">Français</a></li>
+                                    <li><a href="_localization/ja/index_ja.html">日本語</a></li>
+                                    <li><a href="_localization/pt/index_pt.html">Português</a></li>
+                                    <li><a href="_localization/ru/index_ru.html">Русский</a></li>
+                                    <li><a href="_localization/zh/index_zh.html">中国人</a></li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
 
                     <p class="intro">
                         The Diberian culture, and espacially the <a href="lang/languages.html">"Diberian Languages"</a>, are part of a
@@ -491,8 +510,98 @@
                 margin: 5px;
             }
         </style>
-        <script id="localization">
-            //
-        </script>
+        <style>
+            .header-cont {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                border-bottom: 1px solid #a1a2b1;
+            }
+
+            .header-cont h1 {
+                margin: 0;
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+
+            .local-cont {
+                display: flex;
+                justify-content: flex-end;
+                margin-bottom: 4px;
+            }
+
+            .local summary {
+                cursor: pointer;
+                list-style: none;
+                color: #3366cc;
+                line-height: 1;
+                padding: 0;
+            }
+
+            .local summary::-webkit-details-marker {
+                display: none;
+            }
+
+            .local-menu {
+                position: absolute;
+                right: 0;
+                top: 100%;
+                background: white;
+                border: 1px solid #ccc;
+                min-width: 150px;
+                z-index: 9999;
+            }
+
+            .local-menu a {
+                display: block;
+            }
+
+            @media (max-width: 1300px) {
+                .header-cont {
+                    position: relative;
+                    display: revert;
+                    justify-content: revert;
+                    align-items: revert;
+                }
+
+                .header-cont h1 {
+                    margin: 0;
+                    border-bottom: none;
+                    padding-bottom: 0;
+                }
+
+                .local-cont {
+                    display: flex;
+                    justify-content: flex-end;
+                    margin-bottom: 4px;
+                }
+
+                .local summary {
+                    cursor: pointer;
+                    list-style: none;
+                    color: #3366cc;
+                    line-height: 1;
+                    padding: 0;
+                }
+
+                .local summary::-webkit-details-marker {
+                    display: none;
+                }
+
+                .local-menu {
+                    position: absolute;
+                    right: 0;
+                    top: 100%;
+                    background: white;
+                    border: 1px solid #ccc;
+                    min-width: 150px;
+                    z-index: 9999;
+                }
+
+                .local-menu a {
+                    display: block;
+                }
+            }
+        </style>
     </body>
 </html>

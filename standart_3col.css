@@ -250,7 +250,7 @@ h3 {
         font-size: 24px;
     }
 
-    details {
+    details:not(.local) {
         position: static;
         display: none;
     }
