@@ -285,7 +285,7 @@ Contract (soft)
 Hjonþrat
 
 Rot (to be after, help)
-Usjelcen
+Usjeltcen
 
 Multiple things (persons, legs etc)
 -ać
@@ -334,7 +334,7 @@ Have (verb, no to be)
 - Þuðe + Tuse + Tuge
 
 Germany / Germans
-Doicland / Doicah
+Doitcland / Doitcah
 
 Greece / -k
 Griićland / Griićik
@@ -779,7 +779,7 @@ To sharpen (to be after, changes obj.)
 Dornodit
 
 To give (to be after)
-Gebo / Giv
+Imana / Imino / Imæn
 
 Life (soft)
 Bezit
@@ -855,6 +855,9 @@ Hrogerya
 Something
 Bakaw
 
+Someone
+Orbæt
+
 To shine (to be after, help)
 Pratan
 
@@ -925,7 +928,6 @@ Absolutive marker in transitive verb's Objects or intransitive Subjects (case)
 Through (case)
 -sehr²
 
-//UPD//
 Need (to be after)
 Bihar
 
@@ -1127,3 +1129,18 @@ Hrengu
 
 Cave man (hard)
 Diuda
+
+Other
+Bäste
+
+Maybe / Perhaps
+Ahjana
+
+to guard / protect / save (to be after)
+Seinða
+
+Special (suffix if either noun or adjective)
+Beres-
+
+Without (follows the pronoun or noun)
+Habe
