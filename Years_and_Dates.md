@@ -23,7 +23,7 @@ Hymn of Diberians was probably first sung.
 
 100 years is one Epoch (Gjarei) and all 1000 years is one Era (Arfin)
 
-**Therefor:**
+**Therefore:**
 
 18.07.2026 (18th of July 2026)
 
