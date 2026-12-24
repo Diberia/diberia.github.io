@@ -492,7 +492,7 @@ Dark (to be after, help -> if used as verb "To darken", changes object)
 Il²om
 
 Hibernation
-Dvale
+Dalvjuny
 
 To dream (to be after)
 æmäh
@@ -1144,3 +1144,9 @@ Beres-
 
 Without (follows the pronoun or noun)
 Habe
+
+To Hunt (to be after)
+Ihitam
+
+Please
+Metjersj
