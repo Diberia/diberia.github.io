@@ -157,7 +157,7 @@ God / Divine (adjective)
 Kjæsko / Kjænk
 
 Sky (hard)
-Ser²þw
+Hurrjatadan
 
 Wisdom (hard)
 Jahitorsjaw
@@ -1146,7 +1146,10 @@ Without (follows the pronoun or noun)
 Habe
 
 To Hunt (to be after)
-Ihitam
+Yhitan
 
 Please
-Metjersj
+Gagalr
+
+Up
+Hurrja
