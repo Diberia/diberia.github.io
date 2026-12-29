@@ -2,7 +2,7 @@ I
 Ñgé
 
 You
-Suć
+Hé
 
 He/She - It
 Ferþ - Hurþ
@@ -11,7 +11,7 @@ We
 Ñgos
 
 You (all)
-Sweć
+Su
 
 They
 Haiéþ
