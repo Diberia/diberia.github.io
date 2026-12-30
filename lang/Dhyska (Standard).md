@@ -42,10 +42,10 @@ To be stational (like I am good) (indirect) [To be st: Eðjur + Iraður + Iradä
 
 Indirects (me, you etc) (When someone does smthng to an object) [Tbcm: Egjan + Nagja + Ugja]
 - Gire (Gire-gan- + Gir-engen- (Gire-wyn- + Gir-eve-))
-- Sure (Sur-esa- + Sur-eðen- (Sure-sje- + Sur-ebi-))
+- Hére (Hér-esa- + Hér-eðen- (Hére-sje- + Hér-ebi-))
 - Farð - Härð (Far-ðat- - Här-ðat- + Far-sen- - Har-sän- (Fa-rad- + F-arðan-))
 - Gor (Go-rrad- + Go-ran- (Go-raha- + Go-ranu-))
-- Svec (Svec-þé- + Svec-tén- (S-veþe- + S-viða-))
+- Sure (Su-resa- + Su-reðen- (Sur-esje- + Su-rebi-))
 - Haiðe (Ha-iðæ- + Ha-iðän- (L-ysaa- + W-vän-))
 
 Transistive auxiliary appendix (NOR-NORK)
@@ -115,7 +115,7 @@ Father (soft)
 Aiþar
 
 And
-Eðar
+Ku
 
 Or
 Ela
@@ -292,10 +292,10 @@ Multiple things (persons, legs etc)
 
 Possessives (my, your etc) / soft + reflexive
 - Jéra / Héra
-- Sura / Nura
+- Hura / Nura
 - Fera / Hfera + Pera / Hepera
 - Jura / Rhura
-- Swra / Nwra
+- Sura / Gura
 - Harda / Harþa + Karda / Karða
 
 Raid (hard)
@@ -764,7 +764,7 @@ Alone
 Vakuron
 
 Dog (hard)
-Dagur
+Hjagar
 
 Shrine (soft)
 Þanðuyegr
