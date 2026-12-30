@@ -778,7 +778,7 @@ Argas
 To sharpen (to be after, changes obj.)
 Dornodit
 
-To give (to be after)
+To give (to be after, dative (often))
 Imana / Imino / Imæn
 
 Life (soft)
@@ -808,8 +808,8 @@ Ar²jo
 Ending to make adjectives out of verbs
 -ywð
 
-Ending to make nouns out of verbs
--tað
+Ending to make nouns out of verbs / to make people of them
+-tað / -lerj
 
 To starve (to be after, changes obj.)
 Gozpel
@@ -1139,7 +1139,7 @@ Ahjana
 to guard / protect / save (to be after)
 Seinða
 
-Special (suffix if either noun or adjective)
+Special (prefix if either noun or adjective)
 Beres-
 
 Without (follows the pronoun or noun)
@@ -1153,3 +1153,15 @@ Gagalr
 
 Up
 Hurrja
+
+To sing (to be after, dative-dependent?)
+Abesjden
+
+Forest (hard)
+Basu
+
+Fog (soft)
+L²eynu
+
+Thirst (hard)
+Herr
